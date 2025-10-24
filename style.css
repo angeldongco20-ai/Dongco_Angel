@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  font-family: 'Italiana', serif;
+  background-image: url('dongki.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 10px;
+}
+
+.navbar {
+  grid-column: 1 / 11;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  border-radius: 20px;
+  margin: 10px;
+  overflow: hidden;
+}
+
+
+.nav-left {
+  background-color: #D9D9D9;
+  color: black;
+  font-weight: bold;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 25px;
+  height: 100%;
+  font-family: 'Inter', sans-serif;
+  font-weight: normal;
+
+}
+
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background-color: #D9D9D9;
+  padding: 10px;
+  font-family: 'Inter', sans-serif;
+  font-weight: normal;
+  
+}
+
+.nav-right a {
+  text-decoration: none;
+  color: black;
+  padding: 10px 15px;
+  font-weight: normal;
+  transition: background-color 0.3s ease;
+}
+
+.nav-right a:hover {
+  background-color: #0056b3;
+}
+
+
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color:black;
+  align-self: center;
+}
+
+
+.hero {
+  grid-column: 1 / 11;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr); 
+  align-items: center;
+  padding: 50px;
+  min-height: calc(100vh - 100px);
+}
+
+
+.profile {
+  grid-column: 1 / 5; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile img {
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+
+.intro {
+  
+    grid-column: 5 / 11; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 5px;
+    text-align: left;
+  }
+
+
+  .intro h1 {
+    font-size: 3rem;
+    color: black;
+    line-height: 1.5;
+    font-weight: normal; 
+  }
+  
+  

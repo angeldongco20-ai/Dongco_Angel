@@ -1,0 +1,246 @@
+@media screen and (max-width: 1000px) {
+
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1rem 3rem;
+  }
+
+  
+  .nav-right {
+    display: flex;
+    gap: 1.5rem;
+  }
+
+  
+  .menu-icon {
+    display: none;
+  }
+
+ 
+  .hero {
+    grid-template-columns: repeat(10, 1fr);
+    align-items: center;
+    padding: 3rem 4rem;
+  }
+
+  
+  .profile {
+    grid-column: 1 / 5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .profile img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+
+  .intro {
+    grid-column: 5 / 11;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    padding-left: 2rem;
+  }
+
+  .intro h1 {
+    font-size: 3rem;
+    line-height: 1.4;
+    color: black;
+  }
+
+  
+}
+
+
+@media screen and (max-width: 800px) {
+ 
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+  }
+
+ 
+  .nav-right {
+    display: none;
+  }
+
+
+  .menu-icon {
+    display: block;
+    font-size: 30px;
+    color: black;
+    cursor: pointer;
+  }
+
+
+  .hero {
+    grid-template-columns: repeat(10, 1fr);
+    align-items: center;
+    padding: 2rem;
+    text-align: left;
+  }
+
+
+  .profile {
+    grid-column: 1 / 5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .profile img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+
+  .intro {
+    grid-column: 5 / 11;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 1rem;
+  }
+
+  .intro h1 {
+    font-size: 2rem;
+    line-height: 1.5;
+    color: black;
+  }
+
+  
+}
+
+
+@media screen and (max-width: 600px) {
+
+
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1rem 1.5rem;
+  }
+
+
+  .nav-right {
+    display: none;
+  }
+
+ 
+  .menu-icon {
+    display: block;
+    font-size: 30px;
+    color: black;
+    cursor: pointer;
+  }
+
+  
+  .hero {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+    padding: 3rem 1.5rem;
+  }
+
+
+  .profile {
+    grid-column: 1 / 11;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+  }
+
+  .profile img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  
+  .intro {
+    grid-column: 1 / 11;
+    text-align: center;
+  }
+
+  .intro h1 {
+    font-size: 1.5rem;
+    line-height: 1.4;
+    color: black;
+  }
+
+ 
+}
+
+
+@media screen and (max-width: 400px) {
+
+  
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0.8rem 1rem;
+  }
+
+
+  .nav-right,
+  .nav-links {
+    display: none;
+  }
+
+  
+  .menu-icon {
+    display: block;
+    font-size: 28px;
+    color: black;
+    cursor: pointer;
+  }
+
+ 
+  .hero {
+    grid-template-columns: 1fr; 
+    justify-items: center;
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+
+  
+  .profile {
+    grid-column: 1 / 11;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1rem;
+  }
+
+  .profile img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+ 
+  .intro {
+    grid-column: 1 / 11;
+    text-align: center;
+  }
+
+  .intro h1 {
+    font-size: 1.3rem;
+    line-height: 1.4;
+    color: black;
+  }
+
+ 
+}
