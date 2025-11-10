@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Angel L. Dongco</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Italiana&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="about.css" />
+  </head>
+  <body>
+    <div class="grid-container">
+      <header class="navbar">
+        <a href="index.html" class="nav-left">PORTFOLIO</a>
+        <nav class="nav-right">
+          <a href="home.html">HOME</a>
+          <a href="about.html" class="active">ABOUT</a>
+          <a href="contact.html">CONTACT</a>
+        </nav>
+        <span class="menu-icon">&#9776;</span>
+      </header>
+
+      <main class="hero">
+        <div class="profile">
+          <img src="injel.jpg" alt="Profile photo" />
+        </div>
+
+        <div class="intro">
+          <h1>Skills and Expertise</h1>
+          <p>
+            I specialize in crafting clean, functional, and visually appealing
+            web experiences. My skills include front-end development using HTML,
+            CSS, and JavaScript, with an eye for responsive design and user
+            experience. Beyond
+            coding, I value creativity, precision, and problem-solving — turning
+            ideas into seamless digital solutions that inspire and connect.
+          </p>
+        </div>
+      </main>
+    </div>
+    <script>
+      const menuIcon = document.querySelector(".menu-icon");
+      const navRight = document.querySelector(".nav-right");
+      menuIcon.addEventListener("click", () => {
+        navRight.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Angel L. Dongco</title>
+
+  
+    <link
+      href="https://fonts.googleapis.com/css2?family=Italiana&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter&display=swap"
+      rel="stylesheet"
+    />
+
+
+    <link rel="stylesheet" href="contact.css" />
+  </head>
+  <body>
+    <div class="grid-container">
+ 
+      <header class="navbar">
+        <a href="index.html" class="nav-left">PORTFOLIO</a>
+        <nav class="nav-right">
+          <a href="home.html">HOME</a>
+          <a href="about.html">ABOUT</a>
+          <a href="contact.html" class="active">CONTACT</a>
+        </nav>
+        <span class="menu-icon">&#9776;</span>
+      </header>
+
+
+      <main class="hero">
+        <div class="profile">
+          <img src="injel.jpg" alt="Profile photo" />
+        </div>
+
+        <div class="intro">
+          <h1>Contact Me !</h1>
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:angeldongo20@gmail.com">email add</a>
+          </p>
+          <p>
+            <strong>Phone:</strong>
+            <a href="tel:+639123456789">+63 969 240 7227/a>
+          </p>
+          <p>
+            <strong>Facebook:</strong>
+            <a href="https://www.facebook.com/angel.dongco.5?rdid=wukth7VSjIiV7pmM&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1MjYHpDCjY%2F#" target="_blank"
+              >facebook</a
+            >
+          </p>
+          <p>
+            <strong>Instagram:</strong>
+            <a href="https://www.instagram.com/angel_wingsss123/?igsh=OHRxNjBldmt5ODQ4#" target="_blank"
+              >@instagram</a
+            >
+          </p>
+        </div>
+      </main>
+    </div>
+
+    
+    <script>
+      const menuIcon = document.querySelector(".menu-icon");
+      const navRight = document.querySelector(".nav-right");
+      menuIcon.addEventListener("click", () => {
+        navRight.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>
